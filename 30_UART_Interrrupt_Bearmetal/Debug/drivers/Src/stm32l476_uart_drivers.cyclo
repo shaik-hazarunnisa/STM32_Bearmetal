@@ -1,0 +1,16 @@
+../drivers/Src/stm32l476_uart_drivers.c:27:10:RCC_GetPCLK1Value	1
+../drivers/Src/stm32l476_uart_drivers.c:32:10:RCC_GetPCLK2Value	1
+../drivers/Src/stm32l476_uart_drivers.c:37:6:USART_SetBaudRate	2
+../drivers/Src/stm32l476_uart_drivers.c:58:6:USART_PeriClockControl	12
+../drivers/Src/stm32l476_uart_drivers.c:111:6:USART_Init	1
+../drivers/Src/stm32l476_uart_drivers.c:143:6:USART_DeInit	6
+../drivers/Src/stm32l476_uart_drivers.c:170:6:USART_SendData	4
+../drivers/Src/stm32l476_uart_drivers.c:189:6:USART_ReceiveData	3
+../drivers/Src/stm32l476_uart_drivers.c:206:9:USART_SendDataIT	3
+../drivers/Src/stm32l476_uart_drivers.c:233:9:USART_ReceiveDataIT	2
+../drivers/Src/stm32l476_uart_drivers.c:256:6:USART_IRQInterruptConfig	5
+../drivers/Src/stm32l476_uart_drivers.c:281:6:USART_IRQPriorityConfig	1
+../drivers/Src/stm32l476_uart_drivers.c:297:6:USART_IRQHandler	8
+../drivers/Src/stm32l476_uart_drivers.c:353:6:USART_PeripheralControl	2
+../drivers/Src/stm32l476_uart_drivers.c:369:9:USART_GetFlagStatus	2
+../drivers/Src/stm32l476_uart_drivers.c:383:6:USART_ClearFlag	1

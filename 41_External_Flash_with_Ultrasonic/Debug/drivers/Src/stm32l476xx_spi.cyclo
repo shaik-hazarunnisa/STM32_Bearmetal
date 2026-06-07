@@ -1,0 +1,13 @@
+../drivers/Src/stm32l476xx_spi.c:12:6:SPI_PeriClockControl	8
+../drivers/Src/stm32l476xx_spi.c:32:6:SPI_Init	6
+../drivers/Src/stm32l476xx_spi.c:91:6:SPI_SendData	5
+../drivers/Src/stm32l476xx_spi.c:121:6:SPI_ReceiveData	5
+../drivers/Src/stm32l476xx_spi.c:143:9:SPI_Transfer	3
+../drivers/Src/stm32l476xx_spi.c:154:6:SPI_IRQConfig	8
+../drivers/Src/stm32l476xx_spi.c:179:6:SPI_IRQPriorityConfig	1
+../drivers/Src/stm32l476xx_spi.c:189:9:SPI_SendData_IT	2
+../drivers/Src/stm32l476xx_spi.c:207:9:SPI_ReceiveData_IT	2
+../drivers/Src/stm32l476xx_spi.c:222:6:SPI_IRQHandling	6
+../drivers/Src/stm32l476xx_spi.c:248:13:SPI_TXE_InterruptHandle	3
+../drivers/Src/stm32l476xx_spi.c:260:13:SPI_RXNE_InterruptHandle	4
+../drivers/Src/stm32l476xx_spi.c:279:6:SPI_TransmitReceive_IT	2

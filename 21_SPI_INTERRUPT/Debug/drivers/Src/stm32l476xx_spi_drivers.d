@@ -1,0 +1,8 @@
+drivers/Src/stm32l476xx_spi_drivers.o: \
+ ../drivers/Src/stm32l476xx_spi_drivers.c \
+ C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx.h \
+ C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx_spi_drivers.h \
+ C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx.h
+C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx.h:
+C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx_spi_drivers.h:
+C:/Users/Admin/Documents/STM32_W_Bearmetal/03_SPI_INTERRUPT/drivers/Inc/stm32l476xx.h:

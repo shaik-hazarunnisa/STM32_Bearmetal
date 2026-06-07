@@ -1,0 +1,7 @@
+../drivers/Src/stm32l476xx_spi_drivers.c:11:9:SPI_GetFlagStatus	2
+../drivers/Src/stm32l476xx_spi_drivers.c:21:6:SPI_PeriClockControl	8
+../drivers/Src/stm32l476xx_spi_drivers.c:54:6:SPI_Init	6
+../drivers/Src/stm32l476xx_spi_drivers.c:146:6:SPI_DeInit	4
+../drivers/Src/stm32l476xx_spi_drivers.c:164:6:SPI_SendData	5
+../drivers/Src/stm32l476xx_spi_drivers.c:194:6:SPI_ReceiveData	7
+../drivers/Src/stm32l476xx_spi_drivers.c:232:9:SPI_Transfer	3

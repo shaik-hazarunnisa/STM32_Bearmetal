@@ -1,0 +1,14 @@
+../Src/main.c:38:7:SPI_Inits	8	static
+../Src/main.c:53:6:SPI1_GPIOInits	24	static
+../Src/main.c:155:6:Flash_CS_LOW	8	static
+../Src/main.c:159:6:Flash_CS_HIGH	8	static
+../Src/main.c:163:6:Flash_Init	8	static
+../Src/main.c:166:6:Flash_ReadID	24	static
+../Src/main.c:177:6:Flash_WriteEnable	16	static
+../Src/main.c:187:9:Flash_ReadStatus	16	static
+../Src/main.c:202:6:Flash_WaitBusy	8	static
+../Src/main.c:207:6:Flash_Write	32	static
+../Src/main.c:228:6:Flash_Read	32	static
+../Src/main.c:248:6:Flash_EraseSector	24	static
+../Src/main.c:267:6:Flash_PageWrite	32	static
+../Src/main.c:288:5:main	32	static

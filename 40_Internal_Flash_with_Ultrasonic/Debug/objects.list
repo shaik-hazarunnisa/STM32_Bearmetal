@@ -1,0 +1,8 @@
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32l476rgtx.o"
+"./drivers/Src/stm32l476_uart_drivers.o"
+"./drivers/Src/stm32l476xx_gpio_drivers.o"
+"./drivers/Src/stm32l476xx_i2c_drivers.o"
+"./drivers/Src/stm32l476xx_spi.o"

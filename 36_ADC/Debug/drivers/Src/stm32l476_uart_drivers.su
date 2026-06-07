@@ -1,0 +1,17 @@
+../drivers/Src/stm32l476_uart_drivers.c:27:10:RCC_GetPCLK1Value	4	static
+../drivers/Src/stm32l476_uart_drivers.c:32:10:RCC_GetPCLK2Value	4	static
+../drivers/Src/stm32l476_uart_drivers.c:37:6:USART_SetBaudRate	24	static
+../drivers/Src/stm32l476_uart_drivers.c:58:6:USART_PeriClockControl	16	static
+../drivers/Src/stm32l476_uart_drivers.c:111:6:USART_Init	24	static
+../drivers/Src/stm32l476_uart_drivers.c:143:6:USART_DeInit	16	static
+../drivers/Src/stm32l476_uart_drivers.c:170:6:USART_SendData	32	static
+../drivers/Src/stm32l476_uart_drivers.c:189:6:USART_ReceiveData	32	static
+../drivers/Src/stm32l476_uart_drivers.c:206:9:USART_SendDataIT	32	static
+../drivers/Src/stm32l476_uart_drivers.c:229:9:USART_ReceiveDataIT	32	static
+../drivers/Src/stm32l476_uart_drivers.c:252:6:USART_IRQInterruptConfig	16	static
+../drivers/Src/stm32l476_uart_drivers.c:267:6:USART_IRQPriorityConfig	16	static
+../drivers/Src/stm32l476_uart_drivers.c:276:6:USART_IRQHandler	24	static
+../drivers/Src/stm32l476_uart_drivers.c:332:6:USART_PeripheralControl	16	static
+../drivers/Src/stm32l476_uart_drivers.c:348:9:USART_GetFlagStatus	16	static
+../drivers/Src/stm32l476_uart_drivers.c:362:6:USART_ClearFlag	16	static
+../drivers/Src/stm32l476_uart_drivers.c:369:6:USART_ApplicationEventCallback	16	static

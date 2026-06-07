@@ -1,0 +1,8 @@
+../Src/w25qxx.c:12:6:W25Q_Init	8	static
+../Src/w25qxx.c:17:6:W25Q_WriteEnable	16	static
+../Src/w25qxx.c:26:9:W25Q_ReadStatus	16	static
+../Src/w25qxx.c:39:6:W25Q_WaitBusy	8	static
+../Src/w25qxx.c:45:6:W25Q_ReadID	24	static
+../Src/w25qxx.c:55:6:W25Q_Read	32	static
+../Src/w25qxx.c:70:6:W25Q_Write	32	static
+../Src/w25qxx.c:98:6:W25Q_EraseSector	24	static

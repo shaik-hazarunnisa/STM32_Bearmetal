@@ -1,0 +1,12 @@
+../Src/main.c:16:6:TIM2_Init	1
+../Src/main.c:28:6:TIM2_InputCapture_Init	1
+../Src/main.c:59:6:UART_GPIO_Init	1
+../Src/main.c:80:6:UART_Init	1
+../Src/main.c:99:6:delay_us	2
+../Src/main.c:106:6:GPIO_Init_Custom	1
+../Src/main.c:122:6:Trigger_Ultrasonic	1
+../Src/main.c:136:10:Measure_Time	5
+../Src/main.c:160:10:Get_Distance	4
+../Src/main.c:203:6:SPI_GPIO_Init	1
+../Src/main.c:238:6:SPI1_inits	1
+../Src/main.c:254:5:main	1

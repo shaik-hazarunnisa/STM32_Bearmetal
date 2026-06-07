@@ -1,0 +1,6 @@
+../Src/SD_card.c:23:9:SPI1_Transfer	3
+../Src/SD_card.c:34:6:SD_SendClock	2
+../Src/SD_card.c:43:9:SD_SendCommand	3
+../Src/SD_card.c:74:9:SD_Init	2
+../Src/SD_card.c:100:9:SD_WriteSingleBlock	5
+../Src/SD_card.c:148:9:SD_ReadSingleBlock	5
